@@ -1,4 +1,4 @@
-🛒 E-Commerce Web Application
+ 🛒 E-Commerce Web Application
 
 A full-featured eCommerce web application built with modern technologies to provide a seamless shopping experience.
 
@@ -32,7 +32,7 @@ Payments: Stripe / PayPal API
 
 Deployment: Vercel / Netlify (Frontend), Heroku / AWS (Backend)
 
-📂 Project Structure
+Project Structure
 ├── client/              # React frontend
 │   ├── src/
 │   │   ├── components/  # Reusable UI components
